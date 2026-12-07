@@ -36,17 +36,16 @@ Ein **Gem** erstellen und den Text aus [`prompt.txt`](prompt.txt) unter **Anweis
 2. Im Chat auf **Chat konfigurieren → Benutzerdefiniert** klicken und den Text aus [`notebooklm/chat-anweisung.txt`](notebooklm/chat-anweisung.txt) einfügen.
 3. Starten mit: „Frag mich zu Kapitel 3 ab.“
 
-## Modi
+## So läuft eine Sitzung
 
-Sag der KI einfach, welchen Modus du willst:
+Du musst keine Lernmethoden kennen. Die KI stellt dir zuerst **3 kurze Testfragen** zu deinem Thema und schlägt dir danach **zwei passende Methoden** in einfachen Worten vor, zum Beispiel:
 
-- **Abfragen:** Frage für Frage, Fehler kommen später wieder.
-- **Blurting:** Du schreibst ohne Unterlagen alles auf, was du weißt. Die KI vergleicht und fragt die Lücken ab.
-- **Erklären:** Du erklärst ein Thema wie für jemanden ohne Vorwissen, die KI hakt an unklaren Stellen nach.
-- **Karteikarten:** Die KI erstellt Karten im Format `Frage ; Antwort`, importierbar in Anki oder Quizlet.
-- **Probeklausur:** Aufgaben im Prüfungsstil, Korrektur erst am Ende.
+- **Kurz lernen, sofort abfragen**, wenn du kaum Vorwissen hast
+- **Frage für Frage** oder **Karteikarten** (für Anki), wenn die Grundlagen noch wackeln
+- **Erklär es mir**, **Übungsaufgaben** oder **Alles aufschreiben, was du weißt**, wenn es beim Verstehen oder Anwenden hakt
+- **Probeklausur**, wenn schon viel sitzt oder die Prüfung kurz bevorsteht
 
-Am Ende jeder Sitzung bekommst du eine Übersicht „sitzt / wackelt / fehlt“ und einen Vorschlag, wann du was wiederholen solltest.
+Du antwortest einfach mit der Nummer. Am Ende jeder Sitzung bekommst du eine Übersicht „sitzt / wackelt / fehlt“ und einen Vorschlag, wann du was wiederholen solltest.
 
 ## Tipp
 
